@@ -1,0 +1,146 @@
+canonical_identifier: bkk:krp/KR6c0033/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0033/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛仙論
+  identifiers:
+    krp: KR6c0033
+    cbeta: T25n1512
+    cbeta_old_id: T25n1512
+    authorityid: CA0001762
+    json_key: T1512
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T25/T25n1512.xml
+    old_id: T25n1512
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0033_000-T.yaml, hash: 'sha256:d2d6dbb97d4981ef89ded21b74d6c130c1b10a04add9af46b452b297ea7288d9'}
+  - {seq: 1, filename: KR6c0033_001-T.yaml, hash: 'sha256:1ebd84b4972febd12f32f188b5a435a0df49c2a5d2f2b13da90b674cde1217f8'}
+  - {seq: 2, filename: KR6c0033_002-T.yaml, hash: 'sha256:aace97e92bf3e4745300c6867310276f5875248ddeb33ae47c91111f9f1dd1c5'}
+  - {seq: 3, filename: KR6c0033_003-T.yaml, hash: 'sha256:a3adfb9b992868c18fd5a6a7e5e60e17c014e60b61965d060aa532bfc78ee37a'}
+  - {seq: 4, filename: KR6c0033_004-T.yaml, hash: 'sha256:dd00bc478e5214fe21e2911f47dff6203afd3711f30a319ef9fda44beec0421c'}
+  - {seq: 5, filename: KR6c0033_005-T.yaml, hash: 'sha256:608d57b2d8950ae781e7e79cd28c7da1640e0b433d7cdb32564c78e4583843ac'}
+  - {seq: 6, filename: KR6c0033_006-T.yaml, hash: 'sha256:ef00c51014abd2bef3b8451e6a06abdf06d0fc4ecb49020444558f97b54845a9'}
+  - {seq: 7, filename: KR6c0033_007-T.yaml, hash: 'sha256:b2d5d25fb28db6e72fdc71e0486a80ae3f270e108b952c8d7fc9643dda91a346'}
+  - {seq: 8, filename: KR6c0033_008-T.yaml, hash: 'sha256:63b76fe10d607e3e7dc410b93f87dbe0c8660f511fda191c6929859e8742b1db'}
+  - {seq: 9, filename: KR6c0033_009-T.yaml, hash: 'sha256:50df839d274c87a2525610bf30f893cff29e53c481fe3ae7526971969163dcac'}
+  - {seq: 10, filename: KR6c0033_010-T.yaml, hash: 'sha256:24565f406a55e696a1781f63dcecd93a59240aeca7856b8f1ea2c8610d1a1de9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0033_000-T.markers.yaml, hash: 'sha256:5ed7aeb776316892d1abed7aec50a397d05aa3f198ecb242c83cad59de1eeb67'}
+  - {seq: 1, role: markers, filename: assets/KR6c0033_001-T.markers.yaml, hash: 'sha256:4785571a85afb9fd94fbd3971a1dc11209ded9e49fdeb65397e90bf04c6166c0'}
+  - {seq: 2, role: markers, filename: assets/KR6c0033_002-T.markers.yaml, hash: 'sha256:0d41d9d2a2b6d99395b7e38615c298eefd9915ba1d2eb0454a70fc26f1332431'}
+  - {seq: 3, role: markers, filename: assets/KR6c0033_003-T.markers.yaml, hash: 'sha256:ac9e47870525d4119778e95845532ef2e0d679fdc2ea9acb0649cb2e09c7ebd5'}
+  - {seq: 4, role: markers, filename: assets/KR6c0033_004-T.markers.yaml, hash: 'sha256:96eaea06432795f8cf4c37ce9721af240b1b0414bcca143b2cfc13e3d4976215'}
+  - {seq: 5, role: markers, filename: assets/KR6c0033_005-T.markers.yaml, hash: 'sha256:15eedd17b68fb0f3284e188da67fad0b1bfc949085815bdeb09852713271ba91'}
+  - {seq: 6, role: markers, filename: assets/KR6c0033_006-T.markers.yaml, hash: 'sha256:bd1130426af45e4fc4c9339974412f7b4f85c76ac15b3eb046eb6e4a99e0d1f1'}
+  - {seq: 7, role: markers, filename: assets/KR6c0033_007-T.markers.yaml, hash: 'sha256:d3869215cc95b3f6e56dc8bfdb3f18de7791979180c4604603197865620a1dfe'}
+  - {seq: 8, role: markers, filename: assets/KR6c0033_008-T.markers.yaml, hash: 'sha256:f0961e49fe22cc1ba6fa405fcbcc5cfd8e17b20b23bc80829fd7c200428bb6d5'}
+  - {seq: 9, role: markers, filename: assets/KR6c0033_009-T.markers.yaml, hash: 'sha256:ebdac7e1bd31c2083b1b22d7326a502637bfb9155def146045e647e61ee1a606'}
+  - {seq: 10, role: markers, filename: assets/KR6c0033_010-T.markers.yaml, hash: 'sha256:25716b74c2f6d083650cd443c49865acbe4300ec7084a5dba3be3b13384cb9e6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0033_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9558
+  label: 金剛仙論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0033_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 10697
+  label: 金剛仙論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6c0033_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 12018
+  label: 金剛仙論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6c0033_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 10577
+  label: 金剛仙論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6c0033_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 12319
+  label: 金剛仙論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6c0033_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 10786
+  label: 金剛仙論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6c0033_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 11622
+  label: 金剛仙論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6c0033_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 11338
+  label: 金剛仙論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6c0033_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 11011
+  label: 金剛仙論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6c0033_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 10393
+  label: 金剛仙論卷第十
+  type: juan
+  level: 1
+hash: sha256:111292cafb656f491920b6ab1315626c68ce60afc23dce7082550e851652209f

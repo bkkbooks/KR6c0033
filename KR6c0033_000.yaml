@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0033/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛仙論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T25/T25n1512.xml
+    old_id: T25n1512
+hash: sha256:d2d6dbb97d4981ef89ded21b74d6c130c1b10a04add9af46b452b297ea7288d9
